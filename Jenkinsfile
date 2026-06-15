@@ -10,7 +10,7 @@ pipeline
         {
             steps 
             {
-                echo 'This is the main branch'
+                echo 'This is the testing branch'
             }
         }
     }
